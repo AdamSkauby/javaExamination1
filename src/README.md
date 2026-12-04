@@ -23,3 +23,16 @@ Ett problem som uppstod för mig var att jag först skrev programmet med "feltes
 ## Hjälpmedel
 
 Mitt huvudsakliga hjälpmedel har varit kursmaterialet, men jag använde även boken "Java 25 The Complete Guide" av S R Suraj för saker jag inte hittade i kursmaterialet. Slutligen så använde jag mig av GitHub Copilot för att få bra förklarande kommentarer efetrsom jag själv inte är så bra på sådana, tog dock bort eller skrev om många va dessa kommentarer, då det blev väl överflödigt.
+
+## Ny sort
+
+De rader jag lade till i Main var:
+```java
+Parkering elbil = new Elbil("ELB789"); // Skapar en elbil via superklassen. 
+```
+och
+```java
+elbil.andraParkeradeTimmar(4); // Ställer in elbilens giltiga parkeringstid.
+```
+Vilket var det enda som behövdes för att lägga till en ny sort fordon, eftersom jag redan hade gjort det mesta i superklassen och de andra subklasserna. Jag behövde även lägga till en ny subklass "Elbil" som ärver från superklassen "Parkering", men det var inte så mycket kod som behövdes där heller.
+
