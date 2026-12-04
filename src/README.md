@@ -22,7 +22,7 @@ Ett problem som uppstod för mig var att jag först skrev programmet med "feltes
 
 ## Hjälpmedel
 
-Mitt huvudsakliga hjälpmedel har varit kursmaterialet, men jag använde även boken "Java 25 The Complete Guide" av S R Suraj för saker jag inte hittade i kursmaterialet. Slutligen så använde jag mig av GitHub Copilot för att få bra förklarande kommentarer efetrsom jag själv inte är så bra på sådana, tog dock bort eller skrev om många va dessa kommentarer, då det blev väl överflödigt.
+Mitt huvudsakliga hjälpmedel har varit kursmaterialet, men jag använde även boken "Java 25 The Complete Guide" av S R Suraj för saker jag inte hittade i kursmaterialet. Slutligen så använde jag mig av GitHub Copilot för att få bra förklarande kommentarer eftersom jag själv inte är så bra på sådana, tog dock bort eller skrev om många av dessa kommentarer, då de blev lite för utförliga.
 
 ## Ny sort
 
